@@ -2,7 +2,7 @@
 
 A training app that brings workout logging, progress tracking, and AI-assisted nutrition into one place.
 
-[Watch the 45-second demo]([./We-Can-Work-It-Out-demo-progreso.mp4](https://github.com/nicoaguirre897-eng/we-can-work-it-out/blob/main/We-Can-Work-It-Out-demo-progreso.mp4))
+[Watch the 45-second demo](https://github.com/nicoaguirre897-eng/we-can-work-it-out/blob/main/We-Can-Work-It-Out-demo-progreso.mp4)
 
 ## What the app does
 
