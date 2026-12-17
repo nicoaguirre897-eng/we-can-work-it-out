@@ -20,5 +20,5 @@ I built the app in Lovable and refined the workout, nutrition, and coach flows. 
 
 The walkthrough uses sample data. This repository documents the project and its demo; the app source and test credentials are not included.
 
-## Check the app
+## Open the app (sign-in required)
 https://we-can-workitout.lovable.app
